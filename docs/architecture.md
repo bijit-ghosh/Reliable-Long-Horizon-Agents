@@ -2,6 +2,8 @@
 
 A long-horizon run needs an owner, a durable record of its progress, and explicit rules for deciding what can happen next. Define those contracts before choosing a model, workflow engine, or agent framework.
 
+For a first implementation, see [Start with one durable loop](start-small.md). For specific control-flow choices and their failure modes, see [Long-horizon agent patterns](patterns.md).
+
 ## Architecture types
 
 | Architecture | When it fits | What the runtime controls |

@@ -4,6 +4,17 @@ An open-source initiative by Bijit Ghosh exploring how to build reliable, statef
 
 A run should be able to answer three questions at any point. What has been confirmed? What can happen next? What evidence will show that the work is complete?
 
+## Start here
+
+Start with one durable loop. Load the run, choose the next step, record intent, run the tool, verify the result, and commit progress. Keep model judgment inside that loop and add coordination only where the work requires it.
+
+| If you want to… | Read |
+| --- | --- |
+| Build the smallest useful agent | [Start with one durable loop](docs/start-small.md) |
+| Choose a pattern and understand its tradeoffs | [Long-horizon agent patterns](docs/patterns.md) |
+| Design the harness, memory, and operating model | [Architecture and operating guide](docs/architecture.md) |
+| Plan for open gaps and future capabilities | [2027–2030 outlook](docs/outlook.md) |
+
 ## Engineering principles
 
 - **Make control flow explicit.** Define the steps, transition rules, retry limits, and stop conditions in code. The model can propose actions where judgment is needed. The runtime validates those proposals and decides which actions are allowed.
