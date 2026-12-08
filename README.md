@@ -12,6 +12,18 @@ A run should be able to answer three questions at any point. What has been confi
 - **Verify independently.** Define acceptance criteria before execution. Check outputs against those criteria using tests, validators, authoritative readbacks, or human review where appropriate. Record the evidence used to mark a step or run complete.
 - **Keep dependencies replaceable.** Use plain code and data structures for execution rules and state. Keep model and tool integrations at the boundaries so the same workflow can run with different providers. Introduce abstractions when they solve a concrete problem in the workflow.
 
+## Architecture and operating patterns
+
+Start with a durable workflow when the sequence and acceptance criteria are known. Add a bounded planning loop where the next step depends on what the agent discovers. Use event-driven execution for work that waits on external systems or people, and use specialist workers when steps can run independently under separate permissions or budgets. A single run can combine these approaches.
+
+![Animated reference architecture showing intake, context assembly, model proposal, durable intent, worker execution, independent verification, and recovery after a lost acknowledgment.](assets/reference-architecture.gif)
+
+The harness owns transitions and budgets. It assembles context from committed state and evidence, validates and records action intent before dispatch, and advances the run after checking the result. When a worker loses its acknowledgment, the harness reconciles the recorded intent with the external system before deciding whether to retry. [Read the architecture and operating guide](docs/architecture.md).
+
+## Gaps and outlook
+
+Long runs expose gaps in external write guarantees, memory quality, evaluation, and human oversight. At scale, recovery capacity and operator time matter alongside model quality and throughput. The [2027–2030 outlook](docs/outlook.md) describes plausible milestones and the evidence that would make each one credible.
+
 ## Recovery example
 
 Consider an agent that imports a batch of records. It records each intended write with a stable record identifier before calling the destination service. If the process stops after the service accepts a write but before the agent records the acknowledgment, the next run checks the destination for that record. It can then confirm the earlier write, retry safely if the outcome is known and the write is eligible, or pause for review if the outcome remains uncertain. A final readback verifies the imported records against the expected identifiers and values.
