@@ -1,8 +1,12 @@
 # Reliable Long-Horizon Agents
 
+![Reliable Long-Horizon Agents project banner by Bijit Ghosh](assets/project-banner.svg)
+
 An open-source initiative by Bijit Ghosh exploring how to build reliable, stateful AI agents for work that spans many dependent steps and may continue across sessions, context windows, or process restarts.
 
 A run should be able to answer three questions at any point. What has been confirmed? What can happen next? What evidence will show that the work is complete?
+
+[Start small](docs/start-small.md) · [Patterns](docs/patterns.md) · [Architecture](docs/architecture.md) · [Evaluation](docs/evaluation.md) · [Outlook](docs/outlook.md)
 
 ## Start here
 
@@ -13,6 +17,7 @@ Start with one durable loop. Load the run, choose the next step, record intent, 
 | Build the smallest useful agent | [Start with one durable loop](docs/start-small.md) |
 | Choose a pattern and understand its tradeoffs | [Long-horizon agent patterns](docs/patterns.md) |
 | Design the harness, memory, and operating model | [Architecture and operating guide](docs/architecture.md) |
+| Test recovery and compare designs | [Reliability evaluation](docs/evaluation.md) |
 | Plan for open gaps and future capabilities | [2027–2030 outlook](docs/outlook.md) |
 
 ## Engineering principles
@@ -49,7 +54,11 @@ Consider an agent that imports a batch of records. It records each intended writ
 - **Auditability.** Can a maintainer trace a decision from the recorded inputs and state transition to the evidence that justified it?
 - **Portability.** Do the same state transitions and verification rules hold when the model provider changes?
 
-These questions guide the project's architecture and future reference implementations.
+The [evaluation guide](docs/evaluation.md) turns these questions into repeatable exercises for imports, evidence review, batch processing, and approval-based changes.
+
+## Contribute
+
+Share a pattern, a reproducible failure, or an evaluation result. The [contribution guide](CONTRIBUTING.md) describes what to include.
 
 ## License
 

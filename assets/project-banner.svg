@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 300" role="img" aria-labelledby="title desc">
+  <title id="title">Reliable Long-Horizon Agents</title>
+  <desc id="desc">Project banner by Bijit Ghosh, with a teal path linking checkpoints on a dark background.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#2c4154" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="#101927"/>
+      <stop offset="1" stop-color="#101927" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1040" height="300" rx="16" fill="#101927"/>
+  <path d="M580 0H1024Q1040 0 1040 16V284Q1040 300 1024 300H580Z" fill="url(#grid)"/>
+  <rect x="580" width="128" height="300" fill="url(#fade)"/>
+  <g fill="none" stroke="#79dfca" stroke-width="2">
+    <path d="M680 232h80v-64h88v-64h88"/>
+    <path d="M848 168h88v64" stroke-dasharray="4 6" opacity=".65"/>
+    <g fill="#101927">
+      <circle cx="680" cy="232" r="5"/>
+      <circle cx="760" cy="168" r="5"/>
+      <circle cx="848" cy="104" r="5"/>
+      <circle cx="936" cy="232" r="5"/>
+    </g>
+    <circle cx="936" cy="104" r="8" fill="#79dfca"/>
+  </g>
+  <text x="56" y="64" fill="#79dfca" font-family="monospace" font-size="18" letter-spacing="2">BIJIT GHOSH</text>
+  <g fill="#f2f6fc" font-family="Georgia, serif" font-size="54">
+    <text x="52" y="136">Reliable</text>
+    <text x="52" y="196">Long-Horizon Agents</text>
+  </g>
+  <text x="56" y="251" fill="#b9c8db" font-family="system-ui, sans-serif" font-size="20">Build for interruption. Finish with evidence.</text>
+</svg>
