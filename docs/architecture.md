@@ -17,7 +17,9 @@ A document migration could use a fixed intake and approval workflow, a planner t
 
 ## Reference architecture
 
-![Animated reference architecture with a successful run followed by recovery from an uncertain external write.](../assets/reference-architecture.gif)
+![Reference architecture showing the harness, model, tool worker, durable state, independent verifier, and operator review.](../assets/reference-architecture.svg)
+
+[Download the standalone animated diagram](../assets/reference-architecture.html?raw=true) and open it in a browser for step-by-step playback.
 
 1. **Intake.** Record the goal, owner, scope, deadlines, budgets, and acceptance criteria. Assign a stable run ID and a workflow version.
 2. **Context assembly.** Read committed run state and retrieve scoped evidence. Record the artifact versions and configuration behind the context used for consequential decisions.

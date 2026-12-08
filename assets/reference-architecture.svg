@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 960 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="agent-architecture-title agent-architecture-desc" id="reference-architecture-root">
+        <title id="agent-architecture-title">Reliable agent reference architecture</title>
+        <desc id="agent-architecture-desc">The harness gets a proposal from the model, records intent in durable state before dispatch, and commits after independent verification. When a tool outcome is uncertain, reconcile it against the destination and route unresolved effects for operator review.</desc>
+        <defs>
+      <style>#reference-architecture-root { --color-paper: #101927;
+      --color-ink: #f2f6fc;
+      --color-muted: #b9c8db;
+      --color-soft: #b9c8db;
+      --color-accent: #79dfca;
+      --color-rule: rgba(185,200,219,0.30);
+      --font-sans: system-ui, sans-serif;
+      --font-serif: Georgia, serif;
+      --font-mono: ui-monospace, monospace;
+      --motion-fast: 160ms;
+      --motion-step: 480ms;
+      --motion-hold: 720ms;
+      --motion-total: 3600ms;
+      --motion-ease: cubic-bezier(.2,.8,.2,1); }
+      #reference-architecture-root { color: var(--color-ink); font-family: var(--font-sans); }
+      #reference-architecture-root [data-motion-root] { width: min(100%, 1000px); }
+      #reference-architecture-root [data-motion-root] { max-width: 100%; min-width: 0; }
+      #reference-architecture-root .diagram-container { width: 100%; overflow-x: auto; }
+      #reference-architecture-root .motion-ready [data-motion-item] { opacity: .12;
+      transform: translateY(8px);
+      transform-box: fill-box;
+      transform-origin: center;
+      transition: opacity var(--motion-step) var(--motion-ease),
+                  transform var(--motion-step) var(--motion-ease); }
+      #reference-architecture-root .motion-ready [data-motion-item].is-visible, #reference-architecture-root .motion-ready[data-frame="end"] [data-motion-item], #reference-architecture-root .motion-ready[data-frame="static"] [data-motion-item] { opacity: 1;
+      transform: none; }
+      #reference-architecture-root .draw-path { fill: none;
+      stroke: var(--color-accent);
+      stroke-width: 3;
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+      pointer-events: none; }
+      #reference-architecture-root .motion-ready .draw-path.is-visible { animation: reference-architecture-root-draw-path var(--motion-step) linear forwards; }
+      #reference-architecture-root .flow-token { opacity: 0; pointer-events: none; }
+      #reference-architecture-root .motion-ready.is-playing .flow-token.is-visible { opacity: 1;
+      animation: reference-architecture-root-token-flow 3.2s linear 1 forwards; }
+      #reference-architecture-root .motion-ready[data-motion-mode="loop"].is-playing .flow-token.is-visible { animation-iteration-count: infinite; }
+      @keyframes reference-architecture-root-draw-path { to { stroke-dashoffset: 0; } }
+      @keyframes reference-architecture-root-token-flow { 0% { transform: translateX(0); }
+      100% { transform: translateX(240px); } }
+      #reference-architecture-root [data-motion-controls] { display: none;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--color-rule); }
+      #reference-architecture-root .motion-ready [data-motion-controls] { display: flex; }
+      #reference-architecture-root [data-motion-controls][hidden] { display: none !important; }
+      #reference-architecture-root [data-motion-controls] button { min-width: 44px;
+      min-height: 44px;
+      padding: 8px 12px;
+      border: 1px solid var(--color-muted);
+      border-radius: 4px;
+      color: var(--color-ink);
+      background: var(--color-paper);
+      font: 600 12px/1 var(--font-sans);
+      cursor: pointer; }
+      #reference-architecture-root [data-motion-controls] button:hover { border-color: var(--color-accent); }
+      #reference-architecture-root [data-motion-controls] button:focus-visible { outline: 3px solid var(--color-accent);
+      outline-offset: 2px; }
+      #reference-architecture-root [data-motion-controls] button:disabled { cursor: not-allowed; opacity: .45; }
+      #reference-architecture-root [data-motion-status-visible] { margin-left: auto;
+      color: var(--color-muted);
+      font: 500 12px/1.4 var(--font-mono); }
+      #reference-architecture-root .sr-only { position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      white-space: nowrap;
+      border: 0; }
+      #reference-architecture-root noscript p { margin: 12px 0 0;
+      color: var(--color-muted);
+      font: 500 12px/1.4 var(--font-mono); }
+      #reference-architecture-root html[data-motion="static"] [data-motion-controls], #reference-architecture-root html[data-motion="static"] [data-motion-decorative] { display: none !important; }
+      #reference-architecture-root html[data-motion="static"] [data-motion-item] { opacity: 1 !important;
+      transform: none !important;
+      animation: none !important;
+      transition: none !important; }
+      #reference-architecture-root html[data-motion="step"] [data-motion-controls], #reference-architecture-root html[data-motion="step"] [data-motion-decorative] { display: none !important; }
+      #reference-architecture-root html[data-motion="step"] [data-motion-item] { animation: none !important;
+      transition: none !important; }
+      @media (prefers-reduced-motion: reduce) {
+#reference-architecture-root [data-motion-item] { opacity: 1 !important; transform: none !important; }
+      #reference-architecture-root [data-motion-decorative] { display: none !important; }
+      #reference-architecture-root [data-motion-controls] { display: none !important; }
+}
+      @media print {
+#reference-architecture-root .diagram-container { overflow-x: visible; }
+      #reference-architecture-root [data-motion-controls], #reference-architecture-root [data-motion-decorative] { display: none !important; }
+      #reference-architecture-root [data-motion-item] { opacity: 1 !important;
+        transform: none !important;
+        animation: none !important;
+        transition: none !important; }
+}</style>
+          <marker id="reference-architecture-agent-architecture-arrow" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto-start-reverse">
+            <path d="M0 0 L8 4 L0 8 Z" fill="#b9c8db"/>
+          </marker>
+        </defs>
+        <rect width="960" height="400" fill="#101927"/>
+        <path d="M228 92 H376" fill="none" stroke="#b9c8db" marker-end="url(#reference-architecture-agent-architecture-arrow)"/>
+        <text x="302" y="76" text-anchor="middle" fill="#b9c8db" font-family="system-ui, sans-serif" font-size="13">Typed proposal</text>
+        <path d="M584 92 H732" fill="none" stroke="#b9c8db" marker-end="url(#reference-architecture-agent-architecture-arrow)"/>
+        <text x="658" y="76" text-anchor="middle" fill="#b9c8db" font-family="system-ui, sans-serif" font-size="13">Dispatch</text>
+        <path d="M480 136 V244" fill="none" stroke="#b9c8db" marker-start="url(#reference-architecture-agent-architecture-arrow)" marker-end="url(#reference-architecture-agent-architecture-arrow)"/>
+        <text x="548" y="188" text-anchor="middle" fill="#b9c8db" font-family="system-ui, sans-serif" font-size="13">Intent / progress</text>
+        <path d="M836 136 V244" fill="none" stroke="#b9c8db" marker-end="url(#reference-architecture-agent-architecture-arrow)"/>
+        <text x="756" y="188" text-anchor="middle" fill="#b9c8db" font-family="system-ui, sans-serif" font-size="13">Receipt / readback</text>
+        <path d="M732 288 H584" fill="none" stroke="#b9c8db" marker-end="url(#reference-architecture-agent-architecture-arrow)"/>
+        <text x="658" y="272" text-anchor="middle" fill="#b9c8db" font-family="system-ui, sans-serif" font-size="13">Evidence</text>
+        <path d="M376 288 H228" fill="none" stroke="#b9c8db" marker-end="url(#reference-architecture-agent-architecture-arrow)"/>
+        <text x="302" y="272" text-anchor="middle" fill="#b9c8db" font-family="system-ui, sans-serif" font-size="13">Escalate</text>
+        <g data-motion-item="" data-step="1" aria-label="Model. Propose next action">
+          <rect x="20" y="48" width="208" height="88" rx="8" fill="#101927" stroke="#71849a"/>
+          <text x="124" y="84" text-anchor="middle" fill="#f2f6fc" font-family="system-ui, sans-serif" font-size="18" font-weight="600">Model</text>
+          <text x="124" y="108" text-anchor="middle" fill="#b9c8db" font-family="system-ui, sans-serif" font-size="14">Propose next action</text>
+        </g>
+        <g data-motion-item="" data-step="1" aria-label="Harness. Enforce rules and budgets">
+          <rect x="376" y="48" width="208" height="88" rx="8" fill="#183432" stroke="#79dfca"/>
+          <text x="480" y="84" text-anchor="middle" fill="#f2f6fc" font-family="system-ui, sans-serif" font-size="18" font-weight="600">Harness</text>
+          <text x="480" y="108" text-anchor="middle" fill="#b9c8db" font-family="system-ui, sans-serif" font-size="14">Enforce rules and budgets</text>
+        </g>
+        <g data-motion-item="" data-step="2" aria-label="Durable state. Run, intent, and evidence">
+          <rect x="376" y="244" width="208" height="88" rx="8" fill="#183432" stroke="#79dfca"/>
+          <text x="480" y="280" text-anchor="middle" fill="#f2f6fc" font-family="system-ui, sans-serif" font-size="18" font-weight="600">Durable state</text>
+          <text x="480" y="304" text-anchor="middle" fill="#b9c8db" font-family="system-ui, sans-serif" font-size="14">Run, intent, and evidence</text>
+        </g>
+        <g data-motion-item="" data-step="3" aria-label="Tool worker. Apply scoped action">
+          <rect x="732" y="48" width="208" height="88" rx="8" fill="#101927" stroke="#71849a"/>
+          <text x="836" y="84" text-anchor="middle" fill="#f2f6fc" font-family="system-ui, sans-serif" font-size="18" font-weight="600">Tool worker</text>
+          <text x="836" y="108" text-anchor="middle" fill="#b9c8db" font-family="system-ui, sans-serif" font-size="14">Apply scoped action</text>
+        </g>
+        <g data-motion-item="" data-step="4" aria-label="Independent verifier. Check against criteria">
+          <rect x="732" y="244" width="208" height="88" rx="8" fill="#101927" stroke="#71849a"/>
+          <text x="836" y="280" text-anchor="middle" fill="#f2f6fc" font-family="system-ui, sans-serif" font-size="18" font-weight="600">Independent verifier</text>
+          <text x="836" y="304" text-anchor="middle" fill="#b9c8db" font-family="system-ui, sans-serif" font-size="14">Check against criteria</text>
+        </g>
+        <g data-motion-item="" data-step="5" aria-label="Operator review. Resolve uncertain effects">
+          <rect x="20" y="244" width="208" height="88" rx="8" fill="#101927" stroke="#71849a"/>
+          <text x="124" y="280" text-anchor="middle" fill="#f2f6fc" font-family="system-ui, sans-serif" font-size="18" font-weight="600">Operator review</text>
+          <text x="124" y="304" text-anchor="middle" fill="#b9c8db" font-family="system-ui, sans-serif" font-size="14">Resolve uncertain effects</text>
+        </g>
+        <text x="20" y="376" fill="#b9c8db" font-family="system-ui, sans-serif" font-size="15">Recovery · Read back an uncertain effect before retrying. Escalate if it remains unresolved.</text>
+      </svg>

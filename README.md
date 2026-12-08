@@ -27,7 +27,9 @@ Start with one durable loop. Load the run, choose the next step, record intent, 
 
 Start with a durable workflow when the sequence and acceptance criteria are known. Add a bounded planning loop where the next step depends on what the agent discovers. Use event-driven execution for work that waits on external systems or people, and use specialist workers when steps can run independently under separate permissions or budgets. A single run can combine these approaches.
 
-![Animated reference architecture showing intake, context assembly, model proposal, durable intent, worker execution, independent verification, and recovery after a lost acknowledgment.](assets/reference-architecture.gif)
+![Reference architecture showing the harness, model, tool worker, durable state, independent verifier, and operator review.](assets/reference-architecture.svg)
+
+[Download the standalone animated diagram](assets/reference-architecture.html?raw=true) and open it in a browser for step-by-step playback.
 
 The harness owns transitions and budgets. It assembles context from committed state and evidence, validates and records action intent before dispatch, and advances the run after checking the result. When a worker loses its acknowledgment, the harness reconciles the recorded intent with the external system before deciding whether to retry. [Read the architecture and operating guide](docs/architecture.md).
 
